@@ -16,6 +16,10 @@
 > **Function Format**: `rotate_word(text)`
 
 > **Requirement**: `Use string indexing or slicing to construct the returned string.`
+
+- `text[1:]` uses string slicing to extract all characters from index 1 to the end of the string.
+- `text[0]` uses string indexing to isolate the very first character of the string
+- `+` concatenates the sliced substring with the first character, placing the first character at the end while maintaining capitalization.
 ```python
 def rotate_word(text):
     return text[1:] + text [0]
@@ -37,6 +41,10 @@ print(rotate_word("A"))         # Output must be: "A"
 > **Function Format**: `make.username(first_name, last_name)`
 
 > **Requirement**: `Use basic string methods and string concatenation. Return the completed username.`
+
+- `.lower()` converts every character in `first_name` and `last_name` to lowercase.
+- `replace(" ", "")` identifies and removes all space characters from both strings.
+- `+ "." +` concatenates the cleaned first and last names together with a single period separator.
 ```python
 def make_username(first_name, last_name):
     first = first_name.lower().replace(" ","")
@@ -57,6 +65,9 @@ print(make_username("Ana Maria", "De Leon"))   # Output must be: "anamaria.deleo
 > **Function Format**: `swap_bookends(items)`
 
 > **Requirement**: Use extended sequence unpacking in the following form: `first, *middle, last = items`
+
+- `first, *middle, last = items` uses starred sequence unpacking to assign the first element to `first`, the final element to `last`, and all remaining middle items into a separate list named `middle`.
+- `[last] + middle + [first]` wraps `last` and `first` inside single-element lists and concatenates them with `middle`, returning a new list with interchanged positions without changing the original input list.
 ```python
 def swap_bookends(items):
     first, *middle, last = items
