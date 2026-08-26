@@ -7,6 +7,7 @@
 > **Section**: 2ECE-B
 
 > **Date Submitted**: August 26, 2026
+
 *This repository contains my Programming Assignment #1 for the course "Advanced Computer Programming and Algorithms."*
 ### **A. WORD ROTATION PROBLEM**
 
