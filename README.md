@@ -78,3 +78,11 @@ print(swap_bookends(["red", "green", "blue"]))    # Output must be: ['blue', 'gr
 print(swap_bookends([8, 3]))                      # Output must be: [3, 8]
 ```
 *You have reached the end of this programming assignment. Thank you for reading!*
+
+**Jupyter Notebook File Link**: *https://github.com/benisseyonikadevera-dotcom/ECE-2112-BENISSE-DE-VERA-2ECEB/blob/main/De%20Vera_Benisse_2ECEB_PA1.ipynb*
+
+### **README File Version History:**
+- **August 26, 2026**: First README draft uploaded.
+- **August 27, 2026**: Finalized main code content.
+- **August 28, 2026**: Updated format and added details.
+
